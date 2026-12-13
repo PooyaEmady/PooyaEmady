@@ -1,66 +1,80 @@
 <div align="center">
-  <img src="assets/profile-banner.png" alt="Dark navy backend developer banner" width="100%" />
+  <img src="assets/profile-banner.jpg" alt="Cyan and navy developer banner featuring my character" width="100%" />
 </div>
 
-<h1 align="center">Hi, I'm Seyed Mohammad Emadi 👋</h1>
-
-<h3 align="center">Backend Development · Python · Django · PostgreSQL</h3>
+<h1 align="center">Seyed Mohammad Emadi</h1>
+<h3 align="center">Python Developer in Progress · Backend Engineering · Problem Solving</h3>
 
 <p align="center">
-  <a href="https://github.com/PooyaEmady">GitHub</a>
-  ·
-  <a href="README.fa.md">نسخه فارسی</a>
+  <a href="https://github.com/PooyaEmady">
+    <img src="https://img.shields.io/badge/GitHub-PooyaEmady-071521?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub" />
+  </a>
+  <a href="README.fa.md">
+    <img src="https://img.shields.io/badge/Read%20this%20page-فارسی-071521?style=for-the-badge&logo=readme&logoColor=00E5FF" alt="Persian version" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Learning with curiosity. Building with purpose. Improving every day.</i>
 </p>
 
 ---
 
-## About Me
+## About
 
-I'm a software development student building my skills in backend engineering. I enjoy understanding how software works behind the scenes, solving programming problems, and turning what I learn into practical projects.
+I'm a software development student focused on building a solid foundation in Python, problem solving, and backend development. I enjoy breaking problems into smaller pieces, understanding how systems work, and turning new concepts into practical code.
 
-- 🐍 Building my Python programming foundations through exercises and small projects.
+- 🐍 Practicing Python fundamentals, object-oriented programming, and algorithms.
+- 🧮 Exploring numerical computing with NumPy and introductory machine learning.
 - ⚙️ Learning backend development with Django and PostgreSQL.
-- 🧩 Practicing algorithms, object-oriented programming, and problem solving.
-- 🤝 Working on **SansYar**, an academic team project, with a focus on backend tasks.
-- 🌱 Focused on writing clear, maintainable code and improving one project at a time.
+- 🤝 Working on **SansYar**, an academic team project, with an assigned **Backend 1** responsibility.
+- 🌱 Improving my code through practice, review, and small iterative projects.
 
-## Tech Stack & Tools
+## Technologies & Tools
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Python-071521?style=for-the-badge&logo=python&logoColor=00E5FF" alt="Python" />
+  <img src="https://img.shields.io/badge/NumPy-071521?style=for-the-badge&logo=numpy&logoColor=00E5FF" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Django%20(learning)-071521?style=for-the-badge&logo=django&logoColor=00E5FF" alt="Django learning" />
+  <img src="https://img.shields.io/badge/PostgreSQL%20(learning)-071521?style=for-the-badge&logo=postgresql&logoColor=00E5FF" alt="PostgreSQL learning" />
+  <img src="https://img.shields.io/badge/Git-071521?style=for-the-badge&logo=git&logoColor=00E5FF" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-071521?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub" />
 </p>
 
-## Featured Projects
+## Featured Work
 
 ### [Python Learning Journey](https://github.com/PooyaEmady/python-learning-journey)
 
-A structured collection of Python exercises, algorithms, and learning projects.
+A structured collection of Python exercises and small projects from my learning process. It covers programming fundamentals, algorithms, object-oriented programming, NumPy, and introductory machine learning.
 
-- [Linear Regression from Scratch](https://github.com/PooyaEmady/python-learning-journey/tree/main/projects/linear-regression-from-scratch)
-- [K-Nearest Neighbors from Scratch](https://github.com/PooyaEmady/python-learning-journey/tree/main/projects/knn-classifier-from-scratch)
+| Project | Description |
+|---|---|
+| [Linear Regression from Scratch](https://github.com/PooyaEmady/python-learning-journey/tree/main/projects/linear-regression-from-scratch) | A small NumPy experiment using gradient descent to estimate a linear relationship. |
+| [K-Nearest Neighbors Classifier](https://github.com/PooyaEmady/python-learning-journey/tree/main/projects/knn-classifier-from-scratch) | A basic KNN classifier with distance calculations, neighbor selection, and majority voting implemented manually. |
 
-### SansYar
+### SansYar · Academic Team Project
 
-An academic team project. My assigned area is Backend 1, focused on backend development tasks involving Django and PostgreSQL. The repository is not linked here because it may not be publicly accessible.
+My assigned role is **Backend 1**. I am working within the backend scope defined by the team, with shared data-model decisions coordinated with the other backend contributor.
 
 ## GitHub Overview
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PooyaEmady&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PooyaEmady&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PooyaEmady&show_icons=true&include_all_commits=true&hide_border=true&bg_color=071521&title_color=00E5FF&text_color=D7E6EF&icon_color=00E5FF&rank_icon=github" alt="GitHub profile statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PooyaEmady&layout=compact&hide_border=true&bg_color=071521&title_color=00E5FF&text_color=D7E6EF" alt="Most used languages in public repositories" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=PooyaEmady&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=PooyaEmady&hide_border=true&background=071521&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=D7E6EF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8AA6B5" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/PooyaEmady?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20my%20repositories-071521?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Explore repositories" />
+  </a>
 </p>
 
 ---
 
 <p align="center">
-  <b>Learn continuously · Build thoughtfully · Improve every day</b>
+  <b>Stay curious · Keep building · Make progress</b>
 </p>
