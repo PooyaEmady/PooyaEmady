@@ -20,15 +20,20 @@
 
 ---
 
-## About
+<<<<<<< HEAD
+<h2>About Me</h2>
 
-I'm a software development student focused on building a solid foundation in Python, problem solving, and backend development. I enjoy breaking problems into smaller pieces, understanding how systems work, and turning new concepts into practical code.
+I'm an undergraduate Computer Engineering student passionate about software development and backend engineering.
 
-- 🐍 Practicing Python fundamentals, object-oriented programming, and algorithms.
-- 🧮 Exploring numerical computing with NumPy and introductory machine learning.
-- ⚙️ Learning backend development with Django and PostgreSQL.
-- 🤝 Working on **SansYar**, an academic team project, with an assigned **Backend 1** responsibility.
-- 🌱 Improving my code through practice, review, and small iterative projects.
+I enjoy understanding how systems work behind the scenes and building practical solutions through clean, maintainable code.
+
+- 🐍 Strengthening my Python programming skills.
+- ⚙️ Exploring backend development with Django.
+- 🗄️ Learning database design and PostgreSQL.
+- 🧩 Practicing algorithms, data structures, and object-oriented programming.
+- 🤝 Working on SansYar, an academic team project focused on backend development.
+- 🚀 Continuously learning and building real-world projects.
+>>>>>>> 08b678a8fe8b25b576668c98755b3bf5681f0f49
 
 ## Technologies & Tools
 
