@@ -14,7 +14,7 @@
 
 ---
 
-## ## About Me
+<h2>About Me</h2>
 
 I'm an undergraduate Computer Engineering student passionate about software development and backend engineering.
 
