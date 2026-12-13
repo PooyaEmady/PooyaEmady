@@ -1,85 +1,85 @@
 <div align="center">
-  <img src="assets/profile-banner.jpg" alt="Cyan and navy developer banner featuring my character" width="100%" />
+  <img src="assets/profile-banner.jpg" alt="Seyed Mohammad Emadi | Backend Development" width="100%" />
 </div>
 
 <h1 align="center">Seyed Mohammad Emadi</h1>
-<h3 align="center">Python Developer in Progress · Backend Engineering · Problem Solving</h3>
+
+<h3 align="center">Undergraduate Computer Engineering Student</h3>
+
+<p align="center">
+  <strong>Python</strong> · <strong>Backend Development</strong> · <strong>Problem Solving</strong>
+</p>
 
 <p align="center">
   <a href="https://github.com/PooyaEmady">
-    <img src="https://img.shields.io/badge/GitHub-PooyaEmady-071521?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-PooyaEmady-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub profile" />
   </a>
   <a href="README.fa.md">
-    <img src="https://img.shields.io/badge/Read%20this%20page-فارسی-071521?style=for-the-badge&logo=readme&logoColor=00E5FF" alt="Persian version" />
+    <img src="https://img.shields.io/badge/Read%20in-Persian-0B1220?style=for-the-badge&logo=readme&logoColor=22D3EE" alt="Persian version" />
   </a>
 </p>
 
-<p align="center">
-  <i>Learning with curiosity. Building with purpose. Improving every day.</i>
-</p>
+<p align="center"><em>Learning with curiosity. Building with purpose. Improving through practice.</em></p>
 
 ---
 
-<<<<<<< HEAD
-<h2>About Me</h2>
+## About Me
 
-I'm an undergraduate Computer Engineering student passionate about software development and backend engineering.
+I'm an undergraduate Computer Engineering student interested in software development and backend engineering. I enjoy understanding how systems work behind the scenes, breaking problems into manageable steps, and turning what I learn into practical, maintainable code.
 
-I enjoy understanding how systems work behind the scenes and building practical solutions through clean, maintainable code.
+My current interests include:
 
-- 🐍 Strengthening my Python programming skills.
-- ⚙️ Exploring backend development with Django.
-- 🗄️ Learning database design and PostgreSQL.
-- 🧩 Practicing algorithms, data structures, and object-oriented programming.
-- 🤝 Working on SansYar, an academic team project focused on backend development.
-- 🚀 Continuously learning and building real-world projects.
->>>>>>> 08b678a8fe8b25b576668c98755b3bf5681f0f49
+- Strengthening my Python skills through exercises and small projects.
+- Practicing object-oriented programming, algorithms, and data structures.
+- Learning backend development with Django and PostgreSQL.
+- Improving my understanding of databases, authentication, and application structure.
+- Collaborating through Git and GitHub while documenting my progress.
 
-## Technologies & Tools
+## Technical Skills
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-071521?style=for-the-badge&logo=python&logoColor=00E5FF" alt="Python" />
-  <img src="https://img.shields.io/badge/NumPy-071521?style=for-the-badge&logo=numpy&logoColor=00E5FF" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Django%20(learning)-071521?style=for-the-badge&logo=django&logoColor=00E5FF" alt="Django learning" />
-  <img src="https://img.shields.io/badge/PostgreSQL%20(learning)-071521?style=for-the-badge&logo=postgresql&logoColor=00E5FF" alt="PostgreSQL learning" />
-  <img src="https://img.shields.io/badge/Git-071521?style=for-the-badge&logo=git&logoColor=00E5FF" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-071521?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=22D3EE" alt="Python" />
+  <img src="https://img.shields.io/badge/Django%20(Learning)-0B1220?style=for-the-badge&logo=django&logoColor=22D3EE" alt="Django - learning" />
+  <img src="https://img.shields.io/badge/PostgreSQL%20(Learning)-0B1220?style=for-the-badge&logo=postgresql&logoColor=22D3EE" alt="PostgreSQL - learning" />
+  <img src="https://img.shields.io/badge/NumPy-0B1220?style=for-the-badge&logo=numpy&logoColor=22D3EE" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=22D3EE" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub" />
 </p>
 
-## Featured Work
+## Featured Projects
 
 ### [Python Learning Journey](https://github.com/PooyaEmady/python-learning-journey)
 
-A structured collection of Python exercises and small projects from my learning process. It covers programming fundamentals, algorithms, object-oriented programming, NumPy, and introductory machine learning.
+A structured collection of Python exercises and practical projects documenting my progress in programming fundamentals, control flow, data structures, algorithms, object-oriented programming, and introductory numerical computing.
 
-| Project | Description |
-|---|---|
-| [Linear Regression from Scratch](https://github.com/PooyaEmady/python-learning-journey/tree/main/projects/linear-regression-from-scratch) | A small NumPy experiment using gradient descent to estimate a linear relationship. |
-| [K-Nearest Neighbors Classifier](https://github.com/PooyaEmady/python-learning-journey/tree/main/projects/knn-classifier-from-scratch) | A basic KNN classifier with distance calculations, neighbor selection, and majority voting implemented manually. |
+Selected projects:
 
-### SansYar · Academic Team Project
+- [Linear Regression from Scratch](https://github.com/PooyaEmady/python-learning-journey/tree/main/projects/linear-regression-from-scratch) — a basic implementation exploring the core idea behind linear regression.
+- [K-Nearest Neighbors Classifier](https://github.com/PooyaEmady/python-learning-journey/tree/main/projects/knn-classifier-from-scratch) — a from-scratch implementation of a simple classification algorithm.
 
-My assigned role is **Backend 1**. I am working within the backend scope defined by the team, with shared data-model decisions coordinated with the other backend contributor.
+### SansYar — Academic Team Project
+
+A smart gym management and session reservation system designed to help manage memberships, gym sessions, capacity, and related operations.
+
+**My role:** Backend 1, contributing to the backend work as part of the university project team. The planned backend stack includes Django and PostgreSQL.
+
+## Current Learning Focus
+
+- Django project structure, models, ORM, and migrations.
+- PostgreSQL fundamentals and relational data modeling.
+- Authentication, authorization, validation, and permissions.
+- Writing clear, maintainable code and learning to test backend features.
+- Git workflows, code review, and collaborative development.
 
 ## GitHub Overview
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PooyaEmady&show_icons=true&include_all_commits=true&hide_border=true&bg_color=071521&title_color=00E5FF&text_color=D7E6EF&icon_color=00E5FF&rank_icon=github" alt="GitHub profile statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PooyaEmady&layout=compact&hide_border=true&bg_color=071521&title_color=00E5FF&text_color=D7E6EF" alt="Most used languages in public repositories" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=PooyaEmady&hide_border=true&background=071521&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=D7E6EF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8AA6B5" alt="GitHub contribution streak" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/PooyaEmady?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20my%20repositories-071521?style=for-the-badge&logo=github&logoColor=00E5FF" alt="Explore repositories" />
-  </a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PooyaEmady&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=D7E2EA&icon_color=22D3EE&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PooyaEmady&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=D7E2EA" alt="Most used languages" />
 </p>
 
 ---
 
 <p align="center">
-  <b>Stay curious · Keep building · Make progress</b>
+  <strong>Stay curious · Keep building · Make meaningful progress</strong>
 </p>

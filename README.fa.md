@@ -1,80 +1,89 @@
 <div align="center">
-  <img src="assets/profile-banner.jpg" alt="بنر سرمه‌ای و فیروزه‌ای با شخصیت اختصاصی پروفایل" width="100%" />
+  <img src="assets/profile-banner.jpg" alt="سید محمد عمادی | توسعه بک‌اند" width="100%" />
 </div>
 
+<div dir="rtl" align="right">
+
 <h1 align="center">سید محمد عمادی</h1>
-<h3 align="center">یادگیری Python · مهندسی بک‌اند · حل مسئله</h3>
+
+<h3 align="center">دانشجوی کارشناسی مهندسی کامپیوتر</h3>
+
+<p align="center">
+  <strong>پایتون</strong> · <strong>توسعه بک‌اند</strong> · <strong>حل مسئله</strong>
+</p>
 
 <p align="center">
   <a href="https://github.com/PooyaEmady">
-    <img src="https://img.shields.io/badge/GitHub-PooyaEmady-071521?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-PooyaEmady-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE" alt="پروفایل گیت‌هاب" />
   </a>
   <a href="README.md">
-    <img src="https://img.shields.io/badge/Read%20this%20page-English-071521?style=for-the-badge&logo=readme&logoColor=00E5FF" alt="نسخه انگلیسی" />
+    <img src="https://img.shields.io/badge/Read%20in-English-0B1220?style=for-the-badge&logo=readme&logoColor=22D3EE" alt="نسخه انگلیسی" />
   </a>
 </p>
 
-<p align="center">
-  <i>کنجکاو یاد بگیر، هدفمند بساز و هر روز پیشرفت کن.</i>
-</p>
+<p align="center"><em>با کنجکاوی یاد می‌گیرم، هدفمند می‌سازم و با تمرین پیشرفت می‌کنم.</em></p>
 
 ---
 
 ## درباره من
 
-من دانشجوی حوزه توسعه نرم‌افزار هستم و تمرکزم بر ساختن پایه‌ای محکم در Python، حل مسئله و توسعه بک‌اند است. از شکستن مسئله‌های پیچیده به بخش‌های کوچک‌تر، شناخت سازوکار سیستم‌ها و تبدیل مفاهیم تازه به کد عملی لذت می‌برم.
+من دانشجوی کارشناسی مهندسی کامپیوتر هستم و به توسعه نرم‌افزار، به‌ویژه مهندسی بک‌اند، علاقه دارم. از درک سازوکار داخلی سیستم‌ها، تقسیم مسئله‌های پیچیده به بخش‌های کوچک‌تر و تبدیل آموخته‌هایم به کدی کاربردی و قابل نگهداری لذت می‌برم.
 
-- 🐍 تمرین مبانی Python، برنامه‌نویسی شی‌گرا و الگوریتم‌ها.
-- 🧮 آشنایی و تمرین محاسبات عددی با NumPy و مبانی یادگیری ماشین.
-- ⚙️ یادگیری توسعه بک‌اند با Django و PostgreSQL.
-- 🤝 همکاری در پروژه دانشگاهی **SansYar** با مسئولیت تعیین‌شده **Backend 1**.
-- 🌱 بهبود کدنویسی از طریق تمرین، بازبینی و پروژه‌های کوچک و مرحله‌ای.
+زمینه‌هایی که در حال حاضر روی آن‌ها تمرکز دارم:
 
-## فناوری‌ها و ابزارها
+- تقویت مهارت برنامه‌نویسی پایتون از طریق تمرین و پروژه‌های کوچک.
+- تمرین برنامه‌نویسی شیءگرا، الگوریتم‌ها و ساختمان داده.
+- یادگیری توسعه بک‌اند با Django و PostgreSQL.
+- عمیق‌تر کردن درکم از پایگاه داده، احراز هویت و ساختار برنامه‌ها.
+- همکاری با Git و GitHub و مستندسازی مسیر یادگیری و پیشرفتم.
+
+## مهارت‌ها و ابزارهای فنی
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-071521?style=for-the-badge&logo=python&logoColor=00E5FF" alt="Python" />
-  <img src="https://img.shields.io/badge/NumPy-071521?style=for-the-badge&logo=numpy&logoColor=00E5FF" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Django%20(در%20حال%20یادگیری)-071521?style=for-the-badge&logo=django&logoColor=00E5FF" alt="Django" />
-  <img src="https://img.shields.io/badge/PostgreSQL%20(در%20حال%20یادگیری)-071521?style=for-the-badge&logo=postgresql&logoColor=00E5FF" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Git-071521?style=for-the-badge&logo=git&logoColor=00E5FF" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-071521?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Python-0B1220?style=for-the-badge&logo=python&logoColor=22D3EE" alt="Python" />
+  <img src="https://img.shields.io/badge/Django%20(Learning)-0B1220?style=for-the-badge&logo=django&logoColor=22D3EE" alt="Django - در حال یادگیری" />
+  <img src="https://img.shields.io/badge/PostgreSQL%20(Learning)-0B1220?style=for-the-badge&logo=postgresql&logoColor=22D3EE" alt="PostgreSQL - در حال یادگیری" />
+  <img src="https://img.shields.io/badge/NumPy-0B1220?style=for-the-badge&logo=numpy&logoColor=22D3EE" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Git-0B1220?style=for-the-badge&logo=git&logoColor=22D3EE" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub" />
 </p>
 
 ## پروژه‌های منتخب
 
-### [Python Learning Journey](https://github.com/PooyaEmady/python-learning-journey)
+### [مسیر یادگیری پایتون (Python Learning Journey)](https://github.com/PooyaEmady/python-learning-journey)
 
-مجموعه‌ای ساختاریافته از تمرین‌های Python و پروژه‌های کوچک در مسیر یادگیری. موضوعات آن شامل مبانی برنامه‌نویسی، الگوریتم‌ها، برنامه‌نویسی شی‌گرا، NumPy و مبانی یادگیری ماشین است.
+مجموعه‌ای ساختارمند از تمرین‌ها و پروژه‌های کاربردی پایتون که روند یادگیری من را در مبانی برنامه‌نویسی، دستورات کنترلی، ساختمان داده، الگوریتم‌ها، برنامه‌نویسی شیءگرا و مباحث مقدماتی محاسبات عددی ثبت می‌کند.
 
-| پروژه | توضیح |
-|---|---|
-| [Linear Regression from Scratch](https://github.com/PooyaEmady/python-learning-journey/tree/main/projects/linear-regression-from-scratch) | آزمایش کوچک رگرسیون خطی با NumPy و گرادیان کاهشی. |
-| [K-Nearest Neighbors Classifier](https://github.com/PooyaEmady/python-learning-journey/tree/main/projects/knn-classifier-from-scratch) | دسته‌بند KNN با پیاده‌سازی دستی محاسبه فاصله، انتخاب همسایه‌ها و رأی اکثریت. |
+چند نمونه از پروژه‌ها:
 
-### SansYar · پروژه تیمی دانشگاهی
+- [پیاده‌سازی رگرسیون خطی از پایه](https://github.com/PooyaEmady/python-learning-journey/tree/main/projects/linear-regression-from-scratch) — پیاده‌سازی ساده‌ای برای درک ایده اصلی رگرسیون خطی.
+- [دسته‌بند K نزدیک‌ترین همسایه](https://github.com/PooyaEmady/python-learning-journey/tree/main/projects/knn-classifier-from-scratch) — پیاده‌سازی یک الگوریتم ساده دسته‌بندی از پایه.
 
-مسئولیت تعیین‌شده من **Backend 1** است. فعالیت من در محدوده بک‌اند تعریف‌شده توسط تیم انجام می‌شود و تصمیم‌های مربوط به مدل‌های داده مشترک با عضو دیگر بک‌اند هماهنگ می‌شوند.
+### سن‌یار (SansYar) — پروژه تیمی دانشگاهی
 
-## نمای کلی GitHub
+سامانه‌ای برای مدیریت هوشمند باشگاه ورزشی و رزرو سانس که با هدف مدیریت عضویت‌ها، سانس‌های ورزشی، ظرفیت و عملیات مرتبط طراحی شده است.
+
+**نقش من:** عضو Backend 1 تیم پروژه؛ با تمرکز بر مشارکت در توسعه بخش بک‌اند. فناوری‌های برنامه‌ریزی‌شده برای بک‌اند این پروژه Django و PostgreSQL هستند.
+
+## مسیر یادگیری فعلی
+
+- ساختار پروژه در Django، مدل‌ها، ORM و مهاجرت‌های پایگاه داده.
+- مبانی PostgreSQL و طراحی پایگاه داده رابطه‌ای.
+- احراز هویت، سطح دسترسی، اعتبارسنجی و مجوزها.
+- نوشتن کد خوانا و قابل نگهداری و یادگیری آزمون‌نویسی برای قابلیت‌های بک‌اند.
+- گردش‌کارهای Git، بازبینی کد و توسعه مشارکتی.
+
+## نمای کلی فعالیت گیت‌هاب
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PooyaEmady&show_icons=true&include_all_commits=true&hide_border=true&bg_color=071521&title_color=00E5FF&text_color=D7E6EF&icon_color=00E5FF&rank_icon=github" alt="آمار GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PooyaEmady&layout=compact&hide_border=true&bg_color=071521&title_color=00E5FF&text_color=D7E6EF" alt="زبان‌های موجود در مخازن عمومی" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=PooyaEmady&hide_border=true&background=071521&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=D7E6EF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8AA6B5" alt="روند مشارکت در GitHub" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/PooyaEmady?tab=repositories">
-    <img src="https://img.shields.io/badge/مشاهده%20مخازن%20من-071521?style=for-the-badge&logo=github&logoColor=00E5FF" alt="مشاهده مخازن" />
-  </a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PooyaEmady&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=D7E2EA&icon_color=22D3EE&rank_icon=github" alt="آمار گیت‌هاب" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PooyaEmady&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=D7E2EA" alt="زبان‌های پرکاربرد" />
 </p>
 
 ---
 
 <p align="center">
-  <b>کنجکاو بمان · بساز · پیشرفت کن</b>
+  <strong>کنجکاو بمان · ساختن را ادامه بده · هر روز پیشرفت کن</strong>
 </p>
+
+</div>
